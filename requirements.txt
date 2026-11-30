@@ -1,0 +1,10 @@
+docling
+langchain-qdrant
+qdrant-client[fastembed]
+langchain-google-vertexai
+langchain-google-genai
+anthropic[vertex]
+langgraph
+langfuse
+python-dotenv
+redis>=5  # only used when REDIS_URL is set (scaled-out deploy)
